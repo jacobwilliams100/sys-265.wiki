@@ -30,3 +30,4 @@ Enter shell: ```8```
 ```
 ping google.com
 ```
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/76dc029d-605c-44a6-90de-c21e6c80b16c)
