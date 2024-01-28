@@ -1,19 +1,13 @@
 # Initial pfSense Setup
 
 Should VLANS be set up?
-```
-n
-```
+```n```
 
 Enter the WAN interface name:
-```
-em0
-```
+```em0```
 
 Enter the LAN interface name:
-```
-em1
-```
+```em1```
 
 Do you want to proceed: 
 ```y```
