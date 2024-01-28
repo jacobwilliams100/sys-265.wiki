@@ -1,3 +1,4 @@
-```powershell
-Should VLANS be set up? n
+Should VLANS be set up?
+```
+n
 ```
