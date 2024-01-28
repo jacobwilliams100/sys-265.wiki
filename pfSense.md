@@ -22,3 +22,11 @@ IPV6? ```n```
 DHCP? ```n```
 
 Revert to HTTP as the webConfigurator protocol? ```n```
+
+### To test:
+
+Enter shell: ```8```
+
+```
+ping google.com
+```
