@@ -68,3 +68,4 @@ Then Confirm
 Back in Server Manager, click 3: Add other servers to manage
 
 Enter AD01, click "find now", and add.
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/bea3da44-e15a-49cb-aaa9-d23c3f0603ea)
