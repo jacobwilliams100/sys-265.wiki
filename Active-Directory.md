@@ -38,4 +38,8 @@ Install-ADDSForest -DomainName jacob.local
 admin command prompt -> ```sconfig```
 
 ip: ```10.0.5.10```
-gw: ``10.0.5.2```
+gw: ```10.0.5.2``` (FW01's LAN IP)
+dns: ```10.0.5.5``` (AD01's LAN IP)
+hostname: ```mgmt01-jacob```
+
+
