@@ -36,3 +36,6 @@ Install-ADDSForest -DomainName jacob.local
 ## MGMT01
 
 admin command prompt -> ```sconfig```
+
+ip: ```10.0.5.10```
+gw: ``10.0.5.2```
