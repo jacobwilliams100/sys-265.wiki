@@ -32,4 +32,7 @@ Then set up the forest:
 ```powershell
 Install-ADDSForest -DomainName jacob.local
 ```
+
 ## MGMT01
+
+admin command prompt -> ```sconfig```
