@@ -47,4 +47,6 @@ When asked for credentials, enter the ones for the -adm Domain Admin account you
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4b1f37c5-de7e-4e20-a26d-5a3f13fc9d6b)
 
+**IF YOU GET THE ERROR "THE SPECIFIED DOMAIN EITHER DOES NOT EXIST OR COULD NOT BE CONTACTED" DOUBLE CHECK YOUR DNS SETTINGS**
+
 
