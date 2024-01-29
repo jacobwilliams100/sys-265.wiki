@@ -16,3 +16,14 @@ Set Windows Update to manual if not already.
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/95a8d8c4-8a35-4fb2-971b-503dec39abba)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a11c7080-4c20-4a38-886b-aea8dfbe2a56)
+
+Open powershell:
+```
+powershell
+```
+
+Then install Active Directory:
+```powershell
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+It must be spelled perfectly, be careful!
