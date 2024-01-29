@@ -1,4 +1,4 @@
-#Configuring DNS
+# Configuring DNS
 
 On mgmt01, Start->Server Manager->Tools->DNS Manager
 
