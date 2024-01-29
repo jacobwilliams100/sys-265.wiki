@@ -45,4 +45,22 @@ dns: ```10.0.5.5``` (AD01's LAN IP)
 
 hostname: ```mgmt01-jacob```
 
+Use control panel to join jacob.local, then reboot. Make sure you log into the domain from this point on, not localhost.
 
+# Installing Active Directory Features:
+
+Start->Server Manager->Add Roles and Features Wizard
+
+Role-based or feature-based installation
+
+Pick mgmt01
+
+skip roles
+
+check these boxes:
+* AD DS and AD LDS Tools
+* DHCP Server Tools
+* DNS Server Tools
+* File Services Tools
+
+Then Confirm
