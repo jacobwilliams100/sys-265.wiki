@@ -27,3 +27,8 @@ Then install Active Directory:
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
 It must be spelled perfectly, be careful!
+
+Then set up the forest:
+```powershell
+Install-ADDSForest -DomainName jacob.local
+```
