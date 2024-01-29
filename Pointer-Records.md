@@ -6,4 +6,5 @@ Reasons for PTR Records include:
 * Troubleshooting
 
 https://www.cloudflare.com/learning/dns/dns-records/dns-ptr-record/
+
 https://www.okta.com/identity-101/ptr-record/
