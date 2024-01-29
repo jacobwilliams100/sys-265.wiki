@@ -64,3 +64,7 @@ check these boxes:
 * File Services Tools
 
 Then Confirm
+
+Back in Server Manager, click 3: Add other servers to manage
+
+Enter AD01, click "find now", and add.
