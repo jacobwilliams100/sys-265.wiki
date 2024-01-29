@@ -1,6 +1,6 @@
 # Initial Active Directory Setup
 
-### Server Core:
+## Server Core:
 IP: ```10.0.5.5```
 
 Netmask: ```255.255.255.0```
@@ -32,3 +32,4 @@ Then set up the forest:
 ```powershell
 Install-ADDSForest -DomainName jacob.local
 ```
+## MGMT01
