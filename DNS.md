@@ -16,8 +16,11 @@ Network ID: ```10.0.5```
 
 Go to Forward Lookup Zones -> Jacob.local
 Rclick->New Host
+
 name: ```fw01-jacob```
+
 IP: ```10.0.5.2```
+
 check create associated PTR record
 
 
