@@ -10,5 +10,5 @@ named domain admin:
 ```jacob.williams-adm```
 (Add this one to the Domain Admins group)
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4169299e-2446-4a2c-8b5a-ae33a9fb9be9)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/52bc75e7-4d43-4ee7-b09f-d39e90a9aea5)
 
