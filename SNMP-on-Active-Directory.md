@@ -21,6 +21,8 @@ Configure the settings as such:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/466a09b6-52c9-4087-8dfb-94613e2fc87c)
 
+Make sure to restart:
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8d83bf90-1fdc-4bd7-91a3-f0065ddf7aae)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e6971bae-5e75-4c6d-96ef-fb8a86d07654)
