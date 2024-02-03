@@ -1,10 +1,5 @@
-PuTTY is a free and open-source GUI terminal emulator that acts as a client for Telnet, SSH, and other remote access protocols. Simon Tatham developed PuTTY in 1999 and has maintained it ever since. While there are versions for UNIX and LINUX, it is primarily used on Windows because unlike those platforms, Windows did not support SSH natively until recently.
+Simple Network Management Protocol uses a community string, a string that acts a plaintext password to grant access. Because they are plaintext, threat actors who can intercept traffic can read the unencrypted community string and use it to query information from SNMP servers on the network. Best practice is to install SNMPv3, which eliminated the use of community strings, and instead uses usernames and passwords to fully encrypt messages.
 
-PuTTY supports many features including public key authentication, X11 forwarding, and PSFTP (file transfer).
+https://www.rapid7.com/blog/post/2016/01/27/simple-network-management-protocol-snmp-best-practices/
 
-https://www.chiark.greenend.org.uk/~sgtatham/putty/faq.html
-
-https://the.earth.li/~sgtatham/putty/0.80/htmldoc/
-
-https://hpc.nmsu.edu/discovery/software/PuTTY/
-
+https://www.dnsstuff.com/snmp-community-string
