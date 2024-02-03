@@ -29,4 +29,6 @@ PuTTY into NMON01-jacob and query WEB01:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e6971bae-5e75-4c6d-96ef-fb8a86d07654)
 
+We can see the number of lines, as well as system config information
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/db130671-671b-4ce5-b285-8eb5bf318419)
