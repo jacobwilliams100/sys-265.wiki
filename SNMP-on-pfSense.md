@@ -1,6 +1,6 @@
 Using WKS01:
 
-Use web browser to navigate to https://10.0.5.2
+Use web browser to navigate to ```https://10.0.5.2```
 
 Log in, go to services->SNMP
 
