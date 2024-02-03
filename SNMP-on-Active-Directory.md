@@ -1,4 +1,4 @@
-# SNMP on Active Directory
+# SNMP on Active Directory - From MGMT01
 
 We must configure the firewall on AD01 to allow remote Computer Management
 
@@ -11,6 +11,8 @@ Powershell into AD01
 ```
 Enable-PSRemoting -Force
 ```
+
+Now we may use Computer Management on AD01 from MGMT01
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5af5d65e-cdce-42cb-b27f-d9cf7f9b9ee7)
 
