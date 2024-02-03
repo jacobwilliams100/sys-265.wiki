@@ -1,3 +1,7 @@
+# SNMP on Active Directory
+
+We must configure the firewall on AD01 to allow remote Computer Management
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4bac56c6-ed30-4eeb-96f0-f7f14349c1eb)
 
 ```
