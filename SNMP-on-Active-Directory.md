@@ -12,7 +12,9 @@ Powershell into AD01
 Enable-PSRemoting -Force
 ```
 
-Now we may use Computer Management on AD01 from MGMT01
+Now we may use Computer Management on AD01 from MGMT01. This includes managing SNMP
+
+Configure the settings as such:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5af5d65e-cdce-42cb-b27f-d9cf7f9b9ee7)
 
