@@ -25,10 +25,12 @@ Make sure to restart:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8d83bf90-1fdc-4bd7-91a3-f0065ddf7aae)
 
-PuTTY into NMON01-jacob and query WEB01:
+PuTTY into NMON01-jacob and query WEB01 (make sure to include community string):
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e6971bae-5e75-4c6d-96ef-fb8a86d07654)
 
 We can see the number of lines, as well as system config information
+
+Using tcpdump to analyze traffic will dump SNMP requests to the terminal. This shows that SNMP is working.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/db130671-671b-4ce5-b285-8eb5bf318419)
