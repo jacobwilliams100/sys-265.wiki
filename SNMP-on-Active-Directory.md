@@ -14,9 +14,10 @@ Enable-PSRemoting -Force
 
 Now we may use Computer Management on AD01 from MGMT01. This includes managing SNMP
 
-Configure the settings as such:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5af5d65e-cdce-42cb-b27f-d9cf7f9b9ee7)
+
+Configure the settings as such:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/466a09b6-52c9-4087-8dfb-94613e2fc87c)
 
