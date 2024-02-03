@@ -4,11 +4,13 @@ We must configure the firewall on AD01 to allow remote Computer Management
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4bac56c6-ed30-4eeb-96f0-f7f14349c1eb)
 
+Powershell into AD01
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/04f40b45-4627-439b-9978-1242e36dbd2e)
+
 ```
 Enable-PSRemoting -Force
 ```
-
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/04f40b45-4627-439b-9978-1242e36dbd2e)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5af5d65e-cdce-42cb-b27f-d9cf7f9b9ee7)
 
