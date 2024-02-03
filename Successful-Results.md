@@ -6,9 +6,12 @@ Here, we can see that running the nslookup command to the firewall’s lan inter
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5d448149-419e-4968-bb26-ceebbfe2bc97)
 Here, we can see that running the nslookup command to web01’s lan interface (10.0.5.200) returns the hostname web01-jacob as expected. Using the snmpwalk command on this hostname with the community string will return relevant information from web01 including software version information, system uptime, and hostname.
 
+***
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/cb27107d-c49e-44d5-938d-d21c0b7dc761)
 Here, we show that we can successfully send SNMP queries from nmon01-jacob to ad01-jacob. The “system” query returns key system information such as hardware and software details system uptime, and system name.
+
+***
 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/526bde5e-72f2-4596-b27e-330bdd7e0679)
