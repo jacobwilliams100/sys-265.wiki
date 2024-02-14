@@ -44,6 +44,8 @@ add these lines for DNS and suffix
 set ```PermitRootLogin``` to ```no```
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/da9f0614-222c-49b1-8b67-3e4954dcff1a)
 
+```sudo systemctl restart sshd```
+
 
 
 
