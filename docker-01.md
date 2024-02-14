@@ -4,7 +4,7 @@
 
 ```sudo nano /etc/netplan/00-installer-config.yaml```
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0d6e9da7-9281-49f6-b174-1ffafeea6e0d)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ac4b6bb4-b6d6-4a14-9994-06c768922e29)
 
 ```sudo netplan apply```
 
