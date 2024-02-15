@@ -21,7 +21,7 @@ This will disable DHCP, set a static IP address, and designate a DNS server and 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f0d06eb-cd0d-47e2-85c4-d6739aac4582)
 
-```sudo netplan apply```
+Activate new settings with ```sudo netplan apply```
 
 Now we can install network manager so we don't have to do this the clumsy way anymore.
 
