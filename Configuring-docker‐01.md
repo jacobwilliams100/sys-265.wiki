@@ -1,6 +1,6 @@
-## Initial Configuration
+# Initial Configuration
 
-# Networking
+## Networking
 
 ```sudo nano /etc/netplan/00-installer-config.yaml```
 
@@ -12,7 +12,7 @@ Now we can install network manager so we don't have to do this the clumsy way an
 
 ```sudo apt install network-manager --fix-missing```
 
-# Hostname
+## Hostname
 
 Run
 ```sudo hostnamemctl set-hostname docker01-(yourname)```
@@ -25,7 +25,7 @@ add the highlighted line
 
 Save, quit, and run ```sudo systemctl restart cloud-init```
 
-# Domain suffix
+## Domain suffix
 
 ```sudo nano /etc/resolv.conf```
 
@@ -33,13 +33,13 @@ add these lines for DNS and suffix
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a8208343-5e46-47b8-a8bd-294985d909b2)
 
-# Create Sudoer
+# #Create Sudoer
 ```sudo adduser(name)```
 ```sudo visudo```
 ```usermod -aG sudo (username)```
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9bde561a-1af4-428e-a2d7-f809516bc42b)
 
-# Disabling root SSH
+## Disabling root SSH
 ```sudo nano /etc/ssh/sshd_config```
 set ```PermitRootLogin``` to ```no```
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/da9f0614-222c-49b1-8b67-3e4954dcff1a)
