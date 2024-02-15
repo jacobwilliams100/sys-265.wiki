@@ -27,5 +27,8 @@ We will create a docker group for users to use docker without sudo: ```sudo user
 switch to the user with ```su - ${USER}``` and run groups to ensure the user is in the new docker group.
 
 Docker is now installed.
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9098c9dc-aa02-47ef-93dd-6ab463e1fd86)
+
+#Installing Docker Compose
 
