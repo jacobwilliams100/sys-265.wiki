@@ -4,7 +4,18 @@
 
 ```sudo nano /etc/netplan/00-installer-config.yaml```
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ac4b6bb4-b6d6-4a14-9994-06c768922e29)
+and configure: 
+```dhcp4: false```
+```addresses: 10.0.0.12/24```
+```gateway4: 10.0.5.2```
+```
+nameservers:
+search: ['jacob.local']
+addresses [10.0.5.2]
+```
+This will disable DHCP, set a static IP address, and designate a DNS server and domain ex
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f0d06eb-cd0d-47e2-85c4-d6739aac4582)
 
 ```sudo netplan apply```
 
