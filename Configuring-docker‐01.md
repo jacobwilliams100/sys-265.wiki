@@ -6,8 +6,11 @@
 
 and configure: 
 ```dhcp4: false```
+
 ```addresses: 10.0.0.12/24```
+
 ```gateway4: 10.0.5.2```
+
 ```
 nameservers:
 search: ['jacob.local']
