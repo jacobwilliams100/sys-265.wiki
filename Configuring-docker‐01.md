@@ -5,6 +5,7 @@
 ```sudo nano /etc/netplan/00-installer-config.yaml```
 
 and configure: 
+
 ```dhcp4: false```
 
 ```addresses: 10.0.0.12/24```
