@@ -29,8 +29,10 @@ Now we can install network manager so we don't have to do this the clumsy way an
 
 ## Hostname
 
-Run
+Run:
+
 ```sudo hostnamemctl set-hostname docker01-(yourname)```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/621443b4-dc24-403f-8d56-e0b773b8f06b)
 
 ```sudo nano /etc/cloud/cloud.cfg```
