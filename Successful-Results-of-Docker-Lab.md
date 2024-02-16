@@ -58,6 +58,7 @@ https://docs.docker.com/engine/reference/commandline/container_run//
 ***
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5cdb545d-8e82-40c8-a327-c917b1f77c31)
+
 After opening access to the Container’s port (32768) on the host, we can access the dockerized web page from a web browser on another host on the local network (mgmt-01).
 
 ***
