@@ -2,6 +2,13 @@
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/701f9a5f-a16a-4d18-b86c-60a5e2f4c976)
 
+```ping champlain.edu``` to test internet connection
+
+```sudo -i``` to invoke root
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/29710fd8-4d0b-4bc1-bae6-3dbff2dbd0cf)
+
+
 ## Installing Docker on Ubuntu 22.04
 
 
