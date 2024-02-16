@@ -81,13 +81,14 @@ and set ```PermitRootLogin``` to ```no```
 
 Now run ```sudo systemctl restart sshd```
 
-#Hosts file
+# Hosts File
 
 Run ```sudo nano /etc/hosts```
 
 add a new line:
 
 ```10.0.5.0 yourname.local```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/44fab741-98e7-49f2-bd4d-8d32c0196398)
 
 
