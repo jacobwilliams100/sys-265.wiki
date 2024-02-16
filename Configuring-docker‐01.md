@@ -48,10 +48,15 @@ add these lines for DNS and suffix
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a8208343-5e46-47b8-a8bd-294985d909b2)
 
-# #Create Sudoer
+## Create Sudoer
+
+Create user:
 ```sudo adduser(name)```
-```sudo visudo```
+
+Add user to suoders:
+
 ```usermod -aG sudo (username)```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9bde561a-1af4-428e-a2d7-f809516bc42b)
 
 ## Disabling root SSH
