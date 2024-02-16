@@ -40,7 +40,9 @@ Now run ```docker ps``` once more to make sure the container is closed.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/864f739f-be17-4373-9e97-b2381e903b95)
 
-### Dockerized WordPress
+# Dockerized WordPress
+
+##Installation
 
 Create a YAML configuration file for Wordpress: ```touch compose.yaml```
 
@@ -89,3 +91,17 @@ See if its running using ```docker ps```
 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2c12bbbe-7f80-4287-bf76-4e3e05de12d7)
+
+## Configuration
+
+Using web browser on mgmt01 again, navigate to ```http://docker-yourname```
+
+You do not need to specify a specific port because the YAML file tells the webserver to run on HTTP's default port (80)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/62afb527-5ceb-435d-9977-ef49d26ba153)
+
+Follow the basic, intuitive wordpress setup to create a simple webpage.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b6f50853-3a68-4351-8f9a-033b08e154fc)
+
+
