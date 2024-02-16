@@ -5,4 +5,5 @@ WordPress is an open-source web content management platform created by Matt Mull
 It is easy to set up on its own, but requires a web server such as Apache or Nginx, a database such as MySQL or MariaDB, and PHP.
 
 https://www.britannica.com/technology/WordPress
+
 https://wiki.archlinux.org/title/Wordpress
