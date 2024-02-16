@@ -10,6 +10,8 @@ Now run ```docker pa``` to see what port docker is running on.
 
 ### Opening Docker's Port
 
+UFW is the default firewall package on Ubuntu.
+
 Run the following command to grant access to your Docker Container's port:
 
 ```sudo ufw allow tcp/(port#)```
