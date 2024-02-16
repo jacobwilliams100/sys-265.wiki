@@ -42,6 +42,43 @@ Now run ```docker ps``` once more to make sure the container is closed.
 
 ### Dockerized WordPress
 
+Create a YAML configuration file for Wordpress: ```touch compose.yaml```
+
+Copy and paste this configuration from https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml
+
+```
+services:
+  db:
+    # We use a mariadb image which supports both amd64 & arm64 architecture
+    image: mariadb:10.6.4-focal
+    # If you really want to use MySQL, uncomment the following line
+    #image: mysql:8.0.27
+    command: '--default-authentication-plugin=mysql_native_password'
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      - MYSQL_ROOT_PASSWORD=somewordpress
+      - MYSQL_DATABASE=wordpress
+      - MYSQL_USER=wordpress
+      - MYSQL_PASSWORD=wordpress
+    expose:
+      - 3306
+      - 33060
+  wordpress:
+    image: wordpress:latest
+    ports:
+      - 80:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER=wordpress
+      - WORDPRESS_DB_PASSWORD=wordpress
+      - WORDPRESS_DB_NAME=wordpress
+volumes:
+  db_data:
+```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8f4e3bb4-7fbd-4ee8-a9ba-8a7ea63e4d84)
 
 
