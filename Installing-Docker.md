@@ -6,7 +6,9 @@ Install prerequisite packages: ```sudo apt install apt-transport-https ca-certif
 
 Add GPG for Docker repository, run: ```curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg```
 
-Add Docker repository to APY sources: ```echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null```
+Add Docker repository to APY sources: 
+
+```echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null```
 
 Run ```sudo apt update``` again
 
@@ -24,7 +26,7 @@ We will create a docker group for users to use docker without sudo: ```sudo user
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/95341c62-3d88-4ccf-9f0e-e4b26df1dfe3)
 
-switch to the user with ```su - ${USER}``` and run groups to ensure the user is in the new docker group.
+switch to the user with ```su - user``` and run groups to ensure the user is in the new docker group.
 
 Docker is now installed.
 
@@ -32,7 +34,9 @@ Docker is now installed.
 
 # Installing Docker Compose
 
-Use the following command to download the current release of Compose: ```sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose```
+Use the following command to download the current release of Compose: 
+
+```sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose```
 
 Now use this command to make it executable: ```sudo chmod +x /usr/local/bin/docker-compose```
 
@@ -48,14 +52,22 @@ The output should be ```"HELLO SYS265 SNOWY DAYS"```
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/796664b4-6c11-4b3e-a803-23d63fb1dcb0)
 
 Run ```docker images``` to see all downloaded images
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3a258517-b58f-40c2-b848-f28bf9df10d7)
 
 # Docker Arch Linux Container
 
-```cat /etc/lsb-release```
-```echo "Current Kernel is: $(uname -a)"```
+```cat /etc/lsb-release``` shows details about the host kernel
+
+```echo "Current Kernel is: $(uname -a)"``` is another way to show details about the host kernel.
+
+Perform it inside the Docker Container With
 ```docker run -it archlinux /bin/uname -a```
 
+Notice how the output is different?
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a5befda7-1b22-4ee3-a204-0b949e4892d9)
+
+Your Docker installation is ready for more advanced applications!
 
 
