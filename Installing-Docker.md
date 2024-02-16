@@ -1,4 +1,9 @@
-# Installing Docker on Ubuntu 22.04
+* From this point on, docker01 should be accessed via SSH from mgmt-01. This may be done natively with powershell, or with [[[PuTTY]]] (recommended)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/701f9a5f-a16a-4d18-b86c-60a5e2f4c976)
+
+## Installing Docker on Ubuntu 22.04
+
 
 Run ```sudo apt update``` to update existing packages.
 
