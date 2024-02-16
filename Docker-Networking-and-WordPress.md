@@ -42,7 +42,7 @@ Now run ```docker ps``` once more to make sure the container is closed.
 
 ### Dockerized WordPress
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c91330c5-365f-4d82-9b64-49bfdf6524a7)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8f4e3bb4-7fbd-4ee8-a9ba-8a7ea63e4d84)
 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2c12bbbe-7f80-4287-bf76-4e3e05de12d7)
