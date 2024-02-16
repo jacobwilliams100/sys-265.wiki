@@ -18,6 +18,8 @@ Run the following command to grant access to your Docker Container's port:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/51400eb2-8cd9-4230-9cd6-c7f1ff49125f)
 
+### Testing
+
 You should now be able to access the docker through a web browser. Switch to mgmt01, open a web browser, and navigate to
 
 ```http://docker01-yourname:port#```
@@ -28,3 +30,19 @@ It should bring you to a page displaying
 
 ```Hello world!```
 
+This type of Container must be manually closed. Run
+
+```docker ps```
+
+```docker stop (psname)```
+
+Now run ```docker ps``` once more to make sure the container is closed.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/864f739f-be17-4373-9e97-b2381e903b95)
+
+### Dockerized WordPress
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c91330c5-365f-4d82-9b64-49bfdf6524a7)
+
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2c12bbbe-7f80-4287-bf76-4e3e05de12d7)
