@@ -14,7 +14,7 @@ and configure:
 
 ```
 nameservers:
-search: ['jacob.local']
+search: ['yourname.local']
 addresses [10.0.5.2]
 ```
 This will disable DHCP, set a static IP address, and designate a DNS server and domain ex
@@ -47,6 +47,9 @@ Save, quit, and run ```sudo systemctl restart cloud-init```
 ```sudo nano /etc/resolv.conf```
 
 add these lines for DNS and suffix
+
+```nameserver 10.0.5.2```
+```domain yourname.local```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a8208343-5e46-47b8-a8bd-294985d909b2)
 
