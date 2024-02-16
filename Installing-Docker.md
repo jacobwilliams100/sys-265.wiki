@@ -55,6 +55,7 @@ Run ```docker images``` to see all downloaded images
 ```cat /etc/lsb-release```
 ```echo "Current Kernel is: $(uname -a)"```
 ```docker run -it archlinux /bin/uname -a```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a5befda7-1b22-4ee3-a204-0b949e4892d9)
 
 
