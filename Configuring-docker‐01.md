@@ -37,18 +37,23 @@ Run:
 
 ```sudo nano /etc/cloud/cloud.cfg```
 
-add the highlighted line
+add the highlighted line:
+
+```hostname: docker01-yourname```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f45ba17-fc3b-4749-9ef3-9093f036ab20)
 
 Save, quit, and run ```sudo systemctl restart cloud-init```
 
 ## Domain suffix
+Run:
 
 ```sudo nano /etc/resolv.conf```
 
 add these lines for DNS and suffix
 
 ```nameserver 10.0.5.2```
+
 ```domain yourname.local```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a8208343-5e46-47b8-a8bd-294985d909b2)
@@ -65,18 +70,26 @@ Add user to suoders:
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9bde561a-1af4-428e-a2d7-f809516bc42b)
 
 ## Disabling root SSH
+
+Run:
+
 ```sudo nano /etc/ssh/sshd_config```
-set ```PermitRootLogin``` to ```no```
+
+and set ```PermitRootLogin``` to ```no```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/da9f0614-222c-49b1-8b67-3e4954dcff1a)
 
-```sudo systemctl restart sshd```
-
-
-
+Now run ```sudo systemctl restart sshd```
 
 #Hosts file
 
-```sudo nano /etc/hosts```
+Run ```sudo nano /etc/hosts```
+
+add a new line:
+
+```10.0.5.0 yourname.local```
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/44fab741-98e7-49f2-bd4d-8d32c0196398)
+
 
 
 
