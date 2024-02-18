@@ -73,3 +73,5 @@ services:
 
 * You will need to enter your own Plex Claim Code in the 9th line. This is necessary for linking your Plex Server with your account. You may find your token by logging into your Plex account here: https://www.plex.tv/claim/ 
 
+When finished, save + quit.
+
