@@ -9,11 +9,14 @@
 ## Prerequisites:
 This documentation assumes the user is running Ubuntu, and has already installed Docker and Docker-Compose. If you are starting from zero, check out [[Configuring docker‐01]] and [[Installing Docker]].
 
+This documentation also assumes the user has a PLEX account. A free basic account can be created at https://www.plex.tv/
+
 ## Compose File:
 
 First, navigate to the directory you want to run from, then create a new Compose file with ```nano compose.yaml```
 
 Copy and paste the following configuration into the file:
+
 
 ```
 version: '3'
@@ -52,3 +55,5 @@ services:
     volumes:
       - ./html:/usr/share/nginx/html
 ```
+
+* You will need to 
