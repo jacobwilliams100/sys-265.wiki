@@ -75,3 +75,8 @@ services:
 
 When finished, save + quit.
 
+## File Browser Configuration
+
+A couple files need to be manually configured for File Browser to function properly.
+
+Run mkdir 
