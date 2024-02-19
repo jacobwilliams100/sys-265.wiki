@@ -248,6 +248,6 @@ Go back to your docker server, and click on the library. The movie might not hav
 
 Special thanks to ...
 
-* Techdox's Youtube Video: [Simplify Your File Management: Easy Docker Filebrowser Setup Guide!](Simplify Your File Management: Easy Docker Filebrowser Setup Guide!)
+* Techdox's Youtube Video: [Simplify Your File Management: Easy Docker Filebrowser Setup Guide!](https://www.youtube.com/watch?v=V6kHXWKwzn8)
 
-* Diego Asturias' Article [H
+* Diego Asturias' Article [How to Run Plex on Docker: The Complete Guide](rapidseedbox.com/blog/plex-on-docker)
