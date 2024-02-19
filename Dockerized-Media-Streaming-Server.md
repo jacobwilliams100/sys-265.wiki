@@ -139,3 +139,7 @@ Save and quit.
 ## Starting the server
 
 We are now ready to start the system. Run ```docker compose up -d```
+
+In my case, I had to run it again with the ```--remove-orphans``` extension to delete an unused nginx container from a previous project that was interfering with this one.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a51871d3-ce18-4212-ab02-d541a61f1d95)
