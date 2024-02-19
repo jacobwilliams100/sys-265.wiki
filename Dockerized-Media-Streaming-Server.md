@@ -199,21 +199,23 @@ The new Plex server will be available on the left side of the screen. Click it t
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/823d5b7e-7a1e-4356-af25-080d048c364b)
 
-It's empty because we haven't added any media yet. Let's fix that. Go back to the landing page (http://(hostname)/)
+It's empty because we haven't added any media yet. Let's fix that.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c979c1ad-b72a-481b-977a-987d5d96a93f)
+
 
 ## Configuring File Browser
+
+Go back to the landing page (http://(hostname)/)
 
 Click on the "Media Upload and Download" link
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c09a518-293d-4a0d-b546-78ddc6d11540)
 
+login with the default username and password
 
+```username: admin```
 
+```password: admin```
 
-
-
-
-
-
-
-
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/fdb2de9a-a608-4e31-9595-d5181ea1e368)
