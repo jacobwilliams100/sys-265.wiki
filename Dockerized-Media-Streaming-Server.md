@@ -132,3 +132,10 @@ Save and quit.
 </html>
 ```
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/14ecc09c-ab43-4bb4-b263-3b3b03ff719e)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/cc7a1501-e959-42f8-ab19-ac2570c36613)
+
+## Starting the server
+
+We are now ready to start the system. Run ```docker compose up -d```
