@@ -113,7 +113,9 @@ Run ```mkdir html```
 
 ```nano html/index.html```
 
-paste the following HTML code, but ensure you replace "docker01-jacob" with your own domain hostname or IP address.
+paste the following HTML code, but ensure you replace "docker01-jacob" with your own domain hostname or IP address. Note the port numbers for the two applications: 32400 for Plex and 8095 for File Browser.
+
+Save and quit.
 
 ```
 <!DOCTYPE HTML>
