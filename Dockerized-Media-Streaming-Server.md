@@ -101,6 +101,7 @@ paste the following configuration; save and quit
 }
 ```
 
-
-
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3410b1a6-a2ed-4dad-bd81-0543d7ee742b)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/83dc8d2d-a5ce-44fb-bd3d-61d537deca8f)
+
