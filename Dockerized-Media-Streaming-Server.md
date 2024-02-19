@@ -156,9 +156,25 @@ This will be used as the landing page for the streaming server.
 
 Click on the first link: "Access Plex"
 
-You will need to log in before proceeding with setup. This must be the same account that 
+You will need to log in before proceeding with setup. This must be the same account that you configured compose.yaml's Claim Token with.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/57239c06-f07e-4fc0-a09e-a2bd434bca40)
+
+Click "got it"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/dd80b35c-e2b8-42ba-aa0f-f9d3be4c3a0e)
+
+PLEX is a freemium service. You can pay for the features if you want, but this tutorial expects that you are using the free version. Click "X" and proceed.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b5ceb44c-f8e0-4d4b-b2e6-f2bf8668caae)
+
+You can rename the server if you want, click "next"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/31a7b36b-29f0-4b80-9fbe-47675b24dce4)
+
+
+
+
 
 
 
