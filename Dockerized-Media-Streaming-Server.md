@@ -251,3 +251,5 @@ Special thanks to ...
 * Techdox's Youtube Video: [Simplify Your File Management: Easy Docker Filebrowser Setup Guide!](https://www.youtube.com/watch?v=V6kHXWKwzn8)
 
 * Diego Asturias' Article [How to Run Plex on Docker: The Complete Guide](rapidseedbox.com/blog/plex-on-docker)
+
+* Amin's Blog Post [Quick Web Server with Nginx on Docker Compose](https://dev.to/aminnairi/quick-web-server-with-nginx-on-docker-compose-43ol)
