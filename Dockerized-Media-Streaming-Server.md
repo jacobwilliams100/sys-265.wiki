@@ -105,3 +105,28 @@ paste the following configuration; save and quit
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/83dc8d2d-a5ce-44fb-bd3d-61d537deca8f)
 
+## Nginx Configuration
+
+We need to create a landing page for the Nginx web server.
+
+Run ```mkdir html```
+
+```nano html/index.html```
+
+paste the following HTML code, but ensure you replace "docker01-jacob" with your own domain hostname or IP address.
+
+```
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Media Server Home</title>
+<body>
+<center>
+<h1>Media Server Homepage</h1>
+<h2><a href="http://docker01-jacob:32400/web">Access Plex</a></h2>
+<h2><a href="http://docker01-jacob:8095/web">Media Upload/Download</a></h2>
+</center>
+</body>
+</html>
+```
+
