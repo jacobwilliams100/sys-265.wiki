@@ -232,4 +232,22 @@ In this case we are going to upload The Great Train Robbery (1903). This is a pu
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ecc4ff07-5177-4b22-9152-b43a650fc087)
 
+The new file will appear here. If you want to delete a file, you can simply right click->delete icon in the upper right corner. But we aren't going to do that right now.
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/fc7bbe5f-935d-49f8-9952-b85bf8107fb2)
+
+# Media Playback
+
+Now let's go back to the PLEX server via the landing page.
+
+Go back to your docker server, and click on the library. The movie might not have appeared yet. By default, your Plex server will update its library every hour. This interval may be changed in settings. We can also force the server to update its library. Click "Movies" then "Library" then the three dots next to movies, then "Scan Library Files". The move you added should be visible. Click on it to see if you can view it!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/f9bc9439-8088-4f05-8202-e6d13dc7840e)
+
+# Credits
+
+Special thanks to ...
+
+* Techdox's Youtube Video: [Simplify Your File Management: Easy Docker Filebrowser Setup Guide!](Simplify Your File Management: Easy Docker Filebrowser Setup Guide!)
+
+* Diego Asturias' Article [H
