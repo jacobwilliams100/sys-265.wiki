@@ -82,4 +82,25 @@ When finished, save + quit.
 
 A couple files need to be manually configured for File Browser to function properly.
 
-Run mkdir 
+Run ```mkdir filebrowser```
+
+```touch /filebrowser/filebrowser.db```
+
+```nano /filebrowser/settings.json```
+
+paste the following configuration; save and quit
+
+```
+{
+  "port": 80,
+  "baseURL": "",
+  "address": "",
+  "log": "stdout",
+  "database": "/database/filebrowser.db",
+  "root": "/srv"
+}
+```
+
+
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3410b1a6-a2ed-4dad-bd81-0543d7ee742b)
