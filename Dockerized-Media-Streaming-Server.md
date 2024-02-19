@@ -73,6 +73,12 @@ services:
 
 * You will need to enter your own Plex Claim Code in the 9th line. This is necessary for linking your Plex Server with your account. You may find your token by logging into your Plex account here: https://www.plex.tv/claim/ 
 
+Alternatively, you can simply pull this Compose file from Github with the command:
+
+```git https://github.com/jacobwilliams100/sys-265/blob/main/compose.yaml```
+
+But remember, you still need to input your own time zone and Plex Claim Code with nano.
+
 When finished, save + quit.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2f4b153c-c117-46f8-8506-9403fc5e5851)
