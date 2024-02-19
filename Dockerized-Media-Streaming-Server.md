@@ -219,3 +219,17 @@ login with the default username and password
 ```password: admin```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/fdb2de9a-a608-4e31-9595-d5181ea1e368)
+
+Upon logging in, you should really change the admin password to something more secure. Go to settings->Profile settings and enter a new, secure password, and click "update". You can add other uses too, but this only covers the basic functionality.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b6b3dc00-36e2-4cef-8a40-11f9791d0e48)
+
+# Uploading content:
+
+Let's add a movie to the server now! Click "My Files" then the upload button in the upper-right corner of the screen, then "file", then "select the file(s) you want to upload. Then click "Open"
+
+In this case we are going to upload The Great Train Robbery (1903). This is a public domain movie. It is important to only use this software within your legal rights. Copyright laws vary by country. This tutorial does not in any way condone or support digital piracy.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ecc4ff07-5177-4b22-9152-b43a650fc087)
+
+
