@@ -172,6 +172,45 @@ You can rename the server if you want, click "next"
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/31a7b36b-29f0-4b80-9fbe-47675b24dce4)
 
+Click "Add Library"
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/42bb4ef9-5515-4155-a20c-1f19324e663b)
+
+The "library type" is purely cosmetic, and we can add more later. In this case, we will pick "Movies" and proceed.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/26879897-8b86-49a6-b246-526f5347935c)
+
+Browse for Media Folder
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/41992882-822a-4e92-b708-cb75f28c2bf3)
+
+Click "data" and then "Add" (remember, this is the folder we designated in the compose.yaml file). Then "Add Library"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c1f52ba9-b10b-42df-bed3-f0ff680ccfc4)
+
+Click "next"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7c966865-70fe-479b-b978-9dfcb679a6de)
+
+Click "done"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/90e68fcf-fae3-48ea-9460-cce921e33db6)
+
+The new Plex server will be available on the left side of the screen. Click it to view its contents!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/823d5b7e-7a1e-4356-af25-080d048c364b)
+
+It's empty because we haven't added any media yet. Let's fix that. Go back to the landing page (http://(hostname)/)
+
+## Configuring File Browser
+
+Click on the "Media Upload and Download" link
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c09a518-293d-4a0d-b546-78ddc6d11540)
+
+
+
+
+
 
 
 
