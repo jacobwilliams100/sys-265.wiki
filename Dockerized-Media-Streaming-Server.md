@@ -75,6 +75,9 @@ services:
 
 When finished, save + quit.
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2f4b153c-c117-46f8-8506-9403fc5e5851)
+
+
 ## File Browser Configuration
 
 A couple files need to be manually configured for File Browser to function properly.
