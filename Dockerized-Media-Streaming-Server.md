@@ -107,7 +107,7 @@ paste the following configuration; save and quit
 
 ## Nginx Configuration
 
-We need to create a landing page for the Nginx web server.
+We need to create a basic landing page for the Nginx web server. This will act as a homepage for the media server.
 
 Run ```mkdir html```
 
@@ -143,3 +143,22 @@ We are now ready to start the system. Run ```docker compose up -d```
 In my case, I had to run it again with the ```--remove-orphans``` extension to delete an unused nginx container from a previous project that was interfering with this one.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a51871d3-ce18-4212-ab02-d541a61f1d95)
+
+## Configuring PLEX
+
+On a local GUI host (such as mgmt01 or wks01) use a web browser to navigate to http://(hostname)/
+
+Replace hostname with the Docker host's hostname or local IP address.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0debfa64-c77e-448f-bea2-2cf711957381)
+
+This will be used as the landing page for the streaming server. 
+
+Click on the first link: "Access Plex"
+
+You will need to log in before proceeding with setup. This must be the same account that 
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/57239c06-f07e-4fc0-a09e-a2bd434bca40)
+
+
+
