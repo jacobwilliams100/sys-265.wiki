@@ -129,6 +129,19 @@ Now run the script with ```sudo ./secure-ssh.sh (username)``` (the sudo is neces
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9fc3933f-9118-4d8e-99e9-ffa7e1b34dd9)
 
+### Testing
+
+Switch back to web01, and follow the SSH login testing method from the earlier step, but with the new user you created
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/83eeb9e0-81d5-41bd-a4af-56b08ae8c117)
+
+If you entered a passphrase during the key generation step, you will need to enter that. Otherwise, it should just let you in.
+
+Now that it works, go back to docker01 and push the new version of secure-ssh.sh to GitHub!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c766d32-bff6-492d-ab4b-72ee060703e2)
+
+
 
 
 
