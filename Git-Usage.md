@@ -44,4 +44,9 @@ run ```git push``` to sent the committed changes to the github repo. Use your ne
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/25018f13-f50e-456a-aa8b-b294409a48b9)
 
+You should be able to see the changes you committed now, check your GitHub page!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/250ef0be-24ed-4c18-b7ce-b319cbccae8f)
+
+
 
