@@ -79,8 +79,19 @@ We need to clone this updated repo to docker01. Switch over, make sure you are i
 
 We will create a user who can only log in via RSA Private Key. Run:
 
-``````
+```sudo useradd -m -d /home/sys265 -s /bin/bash sys265```
 
+```sudo mkdir /home/sys265/.ssh```
+
+```sudo cp public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys```
+
+```sudo chmod 700 /home/sys265/.ssh```
+
+```sudo chmod 600 /home/sys265/.ssh/authorized_keys```
+
+```sudo chown -R sys265:sys265 /home/sys265/.ssh```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d1466a89-edac-4921-8013-208456ac11a4)
 
 
 
