@@ -77,7 +77,7 @@ We need to clone this updated repo to docker01. Switch over, make sure you are i
 
 # Creating Private Key - Only User
 
-We will create a user who can only log in via RSA Private Key. Run:
+We will create a user who can only log in via RSA Private Key. Your filepaths will likely be different from mine. Run:
 
 ```sudo useradd -m -d /home/sys265 -s /bin/bash sys265```
 
@@ -92,6 +92,13 @@ We will create a user who can only log in via RSA Private Key. Run:
 ```sudo chown -R sys265:sys265 /home/sys265/.ssh```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d1466a89-edac-4921-8013-208456ac11a4)
+
+### Testing
+
+Switch to web01, and try to SSH into docker01 using the new sys265 user. If you set a password for the key, you will need it. Otherwise, it will just let you in. This login is possible because docker01 has the private key.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/61412d56-727f-4bc3-9c39-e6a7270f2462)
+
 
 
 
