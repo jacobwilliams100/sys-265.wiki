@@ -45,6 +45,11 @@ Now do:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a709b8cb-e1ed-4558-819e-c3849484d527)
 
+Push these changes! Don't forget about the token-based access.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c0c6f7c2-e8d6-42ec-a9e3-50096f8de9e9)
+
+
 
 
 
