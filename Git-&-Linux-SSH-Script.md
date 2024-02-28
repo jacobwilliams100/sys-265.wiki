@@ -40,7 +40,7 @@ Give the token the permissions you need, generate it, and copy it to your clipbo
 
 # Pushing Commits
 
-run ```git push``` to sent the committed changes to the github repo
+run ```git push``` to sent the committed changes to the github repo. Use your new token at the password prompt.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/25018f13-f50e-456a-aa8b-b294409a48b9)
 
