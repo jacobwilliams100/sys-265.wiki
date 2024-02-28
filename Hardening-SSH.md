@@ -99,6 +99,10 @@ Switch to web01, and try to SSH into docker01 using the new sys265 user. If you 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/61412d56-727f-4bc3-9c39-e6a7270f2462)
 
+# Scriptifying this Process
+
+We are going to use [[Bash Scripting]] to turn this process into a convenient script!
+
 
 
 
