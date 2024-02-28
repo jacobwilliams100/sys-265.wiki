@@ -103,6 +103,32 @@ Switch to web01, and try to SSH into docker01 using the new sys265 user. If you 
 
 We are going to use [[Bash Scripting]] to turn this process into a convenient script!
 
+Go back into docker01 and ```nano centos7/secure-ssh.sh```
+
+Add the following lines, then save and quit:
+
+```
+username=$1
+useradd -m -d /home/$username  -s /bin/bash $username
+mkdir /home/$username/.ssh
+#mkdir /home/$username/.ssh/authorized_keys
+cp /home/jacob/SYS-265/public-keys/id_rsa.pub /home/$username/.ssh/authorized_keys
+chmod 700 /home/$username/.ssh
+chmod 600 /home/$username/.ssh/authorized_keys
+chown -R $username:$username /home/$username/.ssh
+echo "DONE"
+```
+
+This turns the user creation process from the previous step into a script. You can also find the script on this repo:
+
+https://github.com/jacobwilliams100/sys-265/blob/main/linux/centos7/secure-ssh.sh
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/546104f5-4d31-4f77-b844-013e98da438f)
+
+Now run the script with ```sudo ./secure-ssh.sh (username)``` (the sudo is necessary)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/9fc3933f-9118-4d8e-99e9-ffa7e1b34dd9)
+
 
 
 
