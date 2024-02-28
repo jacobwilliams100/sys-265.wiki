@@ -1,6 +1,6 @@
 # SSH Hardening
 
-This section will be completed on the CentOS 7 VM web01
+This section will be completed on the VMs web01(centos 7) and docker01 (ubuntu)
 
 ### Installing Git on CentOS
 
@@ -140,10 +140,3 @@ If you entered a passphrase during the key generation step, you will need to ent
 Now that it works, go back to docker01 and push the new version of secure-ssh.sh to GitHub!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c766d32-bff6-492d-ab4b-72ee060703e2)
-
-
-
-
-
-
-
