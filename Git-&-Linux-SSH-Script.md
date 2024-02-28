@@ -18,3 +18,25 @@ You will need to create a directory to hold docker01's docker project files. run
 
 # Adding Stuff
 
+run ```echo docker configuration >> README.md``` to make a change to README.md
+
+run ```git add .```
+
+run ```git status```
+
+You will see the status of the changes.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d185dc24-a734-457d-966d-2bf85fb6e308)
+
+# Tokenized Access
+
+GitHub has deprecated password access and you will need to generate a token for access instead. A classic token will be fine
+
+https://github.com/settings/tokens/new
+
+Give the token the permissions you need, generate it, and copy it to your clipboard.
+
+# Pushing Commits
+
+```
+
