@@ -49,6 +49,26 @@ Push these changes! Don't forget about the token-based access.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c0c6f7c2-e8d6-42ec-a9e3-50096f8de9e9)
 
+# RSA Keypair
+
+make a directory for public keys in the folder
+
+```mkdir public-keys```
+
+enter the directory: ```cd public-keys```
+
+Generate a keypair: ```ssh-keygen -t rsa -C "sys265"
+
+The default directory is fine, set a password though.
+
+copy the PUBLIC KEY ONLY into the repo (NOT THE PRIVATE KEY!!)
+
+```sudo cp ~/.ssh/id_rsa/.pub .```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/f01fba22-7f6c-4f3a-9fc7-724610ad365b)
+
+Once again, push the changes!
+
 
 
 
