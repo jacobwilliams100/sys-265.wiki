@@ -32,11 +32,13 @@ Follow the same sequence of steps from [[Git on Linux]] to add, commit, and push
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b3b397e9-1c16-4ed1-8f32-50326fca64dd)
 
+Check your Github. The new mgmt01 folder, with readme and the content you added should be visible!
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c70004df-ab58-46d6-9661-88fa40ca53d4)
 
+# Updating docker01
 
+The repo is now outdated on docker01! go on there and simply run ```git pull```
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5f139437-2a39-4b8e-a577-db1442e34b70)
 
-
-
-
-
+It's now up to date with the repo. It's that easy!
