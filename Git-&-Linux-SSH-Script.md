@@ -36,7 +36,12 @@ https://github.com/settings/tokens/new
 
 Give the token the permissions you need, generate it, and copy it to your clipboard.
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7bfb8380-0f15-47c3-b00f-fa71ed0e9f7f)
+
 # Pushing Commits
 
-```
+run ```git push``` to sent the committed changes to the github repo
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/25018f13-f50e-456a-aa8b-b294409a48b9)
+
 
