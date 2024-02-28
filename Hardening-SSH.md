@@ -69,7 +69,17 @@ copy the PUBLIC KEY ONLY into the repo (NOT THE PRIVATE KEY!!)
 
 Once again, push the changes!
 
+# Updating to docker01
 
+We need to clone this updated repo to docker01. Switch over, make sure you are in the repo's local directory and run ```git pull```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2f1da48b-70d2-4f31-9488-a31c760ca31c)
+
+# Creating Private Key - Only User
+
+We will create a user who can only log in via RSA Private Key. Run:
+
+``````
 
 
 
