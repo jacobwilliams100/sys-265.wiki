@@ -48,5 +48,16 @@ You should be able to see the changes you committed now, check your GitHub page!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/250ef0be-24ed-4c18-b7ce-b319cbccae8f)
 
+# Cloning
+
+Cloning is basically the reverse of pushing. It copies files from the repo to the local computer. Let's test it now.
+
+Delete the readme with ```rm README.md```
+
+Run '''git checkout .``` to recover the file by cloning
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3547a3e1-fc30-457c-9fbe-40eb26df690a)
+
+
 
 
