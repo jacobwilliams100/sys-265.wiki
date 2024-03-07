@@ -41,7 +41,12 @@ Follow the ubuntu network Config setups from [[Configuring docker‐01]], but us
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/449877d8-78bf-4a04-8602-aaf980896c7c)
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/6b419bb6-db3b-4b4b-98fc-a7069aa264e4)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d165491c-5d22-40a7-9e6b-cdb1042c8f64)
+
+### Deployer User
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/67797d70-f51e-450b-94b3-49fe1200417d)
+
 
 
 
