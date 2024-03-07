@@ -27,6 +27,23 @@ Follow the ubuntu network Config setups from [[Configuring docker‐01]], but us
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8d699a56-b3b1-4011-a203-f68085d0b386)
 
+### deployer user
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0deaa555-845f-4806-91be-83349509da2c)
+
+##  ansible02
+
+### Net Config
+
+```nmtui``` is the most intuitive way to do this on Rocky Linux
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/cdc6fa91-fb9f-41ac-b5b6-8fc05139590b)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/449877d8-78bf-4a04-8602-aaf980896c7c)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/6b419bb6-db3b-4b4b-98fc-a7069aa264e4)
+
+
 
 
 
