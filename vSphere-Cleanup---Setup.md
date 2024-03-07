@@ -15,3 +15,7 @@ Follow the ubuntu network Config setups from [[Configuring docker‐01]], but us
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/f3072abe-5b6a-4faf-9ddf-f93aad3b1c1b)
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/bede664f-28c3-41fb-af1f-742d8edc71bd)
+
+
+
