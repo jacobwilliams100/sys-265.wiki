@@ -47,6 +47,13 @@ Follow the ubuntu network Config setups from [[Configuring docker‐01]], but us
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/67797d70-f51e-450b-94b3-49fe1200417d)
 
+## DNS Records
+
+Don't forget to add PTR and A records for the new hosts on MGMT01!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/af0f3837-f8a8-4f0a-85c6-6e2f04d586e1)
+
+
 
 
 
