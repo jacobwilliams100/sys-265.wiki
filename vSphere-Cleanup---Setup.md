@@ -7,6 +7,8 @@ controller01 (Ubuntu)
 ansible01 (CentOS 7)
 ansible01 (Rocky Linux)
 
+## Controller
+
 ### Network Config
 
 Follow the ubuntu network Config setups from [[Configuring docker‐01]], but use the IPV4 address ```10.0.5.90/24``` instead
@@ -16,6 +18,15 @@ Follow the ubuntu network Config setups from [[Configuring docker‐01]], but us
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/f3072abe-5b6a-4faf-9ddf-f93aad3b1c1b)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/bede664f-28c3-41fb-af1f-742d8edc71bd)
+
+## ansible01
+
+### Net Config
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/93ffff77-02f6-429e-bba1-25b8ece70f54)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8d699a56-b3b1-4011-a203-f68085d0b386)
+
 
 
 
