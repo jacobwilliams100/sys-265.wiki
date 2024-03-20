@@ -24,6 +24,8 @@ Add a line [webmin] between ansible1 and ansible2
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0e751d04-63fb-4854-96c9-997d9bd3a661)
 
+This screenshot shows ansible running the “ping” command, but only on hosts categorized as [webmin] in the inventory.txt file. Notice that only a text block is generated for ansible2, the only host categorized as [webmin].
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/96870669-31d4-4ddb-b560-498256b24d20)
 
 
