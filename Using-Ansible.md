@@ -33,3 +33,35 @@ This screenshot shows ansible running the “ping” command, but only on hosts 
 ## Playbooks
 
 ### Webmin Playbook Installation
+
+Run these commands to download, install, and verify the "webmin" role.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ed37aae8-75d0-4afd-b1e1-f04ee1daa89d)
+
+### Usage
+
+# Webmin.yml
+
+Create roles/webmin.yml with the following lines:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d14ef3ba-d451-4daa-a546-87b49ccbef9c)
+
+Save + exit
+
+# Reconfiguring webmin.yml
+
+We must make a slight edit to webmin.yml for use on rocky.
+
+Enter ```sudo nano roles/semuadmin.webmin/tasks/webmin.yml```
+
+Switch this text from "RedHat" to "Rocky", save + quit
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/fa6305aa-c1bf-45b9-9e9e-7aefb9471376)
+
+Now lets run the playbook! Run: ```ansible-playbook -i inventory.txt roles/webmin.yml```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5ba3693f-18ff-40fa-869d-478403ebd821)
+
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/dbca5655-f5a9-4246-a9cb-1028153e62d0)
+
