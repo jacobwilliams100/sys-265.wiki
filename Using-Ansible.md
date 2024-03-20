@@ -60,8 +60,13 @@ Switch this text from "RedHat" to "Rocky", save + quit
 
 Now lets run the playbook! Run: ```ansible-playbook -i inventory.txt roles/webmin.yml```
 
+This could take a long time. Be patient.
+Successful results will look like this!
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5ba3693f-18ff-40fa-869d-478403ebd821)
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/040cf5cd-924c-485f-808d-939f94976b24)
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/dbca5655-f5a9-4246-a9cb-1028153e62d0)
+
+
 
