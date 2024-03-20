@@ -12,4 +12,9 @@ run this command to create a sudoers file on all linux systems:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/379715f6-c8b0-4b69-bea4-2a173b67e4e1)
 
+Generating key:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b721bf4c-c716-441a-873e-60b5dcccc30b)
+
+
 
