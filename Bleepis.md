@@ -16,5 +16,10 @@ Generating key:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b721bf4c-c716-441a-873e-60b5dcccc30b)
 
+Moving Keys:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/70a4dc3e-12d0-4042-afd4-c98c9ba0d27e)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/53953968-efdc-45bb-af45-1e85eae60b8d)
 
 
