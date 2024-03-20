@@ -1,3 +1,5 @@
+## Basic Use
+
 Run the following commands to test Ansible
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/6879131f-41e9-4031-a38d-dbb128cc0d7e)
@@ -28,4 +30,6 @@ This screenshot shows ansible running the “ping” command, but only on hosts 
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/96870669-31d4-4ddb-b560-498256b24d20)
 
+## Playbooks
 
+### Webmin Playbook Installation
