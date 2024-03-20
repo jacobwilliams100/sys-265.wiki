@@ -6,4 +6,23 @@ Run the following commands to test Ansible
 
 The two green blocks of text show successful use of the command.
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a59483e8-4341-4d65-ae83-354aa13716c9)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0a4af492-6877-4bb4-8928-98194562161e)
+
+### Categorizing Ansible hosts
+
+We will edit the inventory to categorize ansible2 as "webmin"
+
+```nano inventory.txt```
+
+Add a line [webmin] between ansible1 and ansible2
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c13f787c-e89f-4213-a1a2-fc713cb7f49e)
+
+```cat inventory.txt```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0e751d04-63fb-4854-96c9-997d9bd3a661)
+
+
 
