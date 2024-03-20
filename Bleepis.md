@@ -22,4 +22,7 @@ Moving Keys:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/53953968-efdc-45bb-af45-1e85eae60b8d)
 
+Successful passwordless login and elevation
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7447862d-d27d-4abc-8edb-c62d972852aa)
 
