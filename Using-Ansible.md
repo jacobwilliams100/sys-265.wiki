@@ -69,6 +69,8 @@ Successful results will look like this!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0c77f893-4e86-4bf9-ae41-f3eddd76f413)
 
+This screenshot shows that mgmt01 can use the webmin web client to view ansible2’s system resource usage, network information, and more.
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/81e09781-18e8-49e5-a0af-3f9ef3d7a262)
 
 
