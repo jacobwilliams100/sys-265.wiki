@@ -73,7 +73,7 @@ This screenshot shows that mgmt01 can use the webmin web client to view ansible2
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/81e09781-18e8-49e5-a0af-3f9ef3d7a262)
 
-# Ansible Mini-Project: GGIINNOO Webserver
+# Ansible Mini-Project: ggiinnoo Webserver
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f619ef7-f9f1-4fa1-9ab9-d1d3643374d0)
 
