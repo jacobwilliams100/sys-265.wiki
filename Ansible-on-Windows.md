@@ -6,4 +6,21 @@ This is extremely challenging and I tried many things that did not work. Just fo
 
 https://www.saotn.org/install-openssh-in-windows-server/
 
-### 
+When it is installed, you should be able to see it in the services list on server manager:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/22516a3d-fe4a-4c9e-a842-9f467e4504cc)
+
+
+### Set Powershell to be the Default Shell for SSH
+
+Run these two commands:
+
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+```
+
+```
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/df9e73d8-31c5-4978-9fcc-d7c47525c362)
