@@ -2,11 +2,8 @@ We will be using Ansible to automate processes on Windows, using Windows server 
 
 ### Install OpenSSH Service
 
-Open admin command prompt, enter:
+This is extremely challenging and I tried many things that did not work. Just follow the instructions here, under "Install "Windows for OpenSSH" using PowerShell"
 
-```
-Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
-Start-Service sshd
-Set-Service -Name sshd -StartupType 'Automatic'
-```
+https://www.saotn.org/install-openssh-in-windows-server/
 
+### 
