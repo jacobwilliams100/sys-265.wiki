@@ -24,3 +24,5 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 ```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/df9e73d8-31c5-4978-9fcc-d7c47525c362)
+
+### SSH into MGMT01
