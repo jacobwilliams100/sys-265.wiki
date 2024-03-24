@@ -77,3 +77,10 @@ This screenshot shows that mgmt01 can use the webmin web client to view ansible2
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f619ef7-f9f1-4fa1-9ab9-d1d3643374d0)
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/45ea4fab-116a-4a0b-a8c1-6ec52dc91d51)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5726bc96-45d1-4146-92c0-97a1267a076e)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/71e8a44c-2a2c-4cab-9b3b-10b8c9a2e860)
+
+
