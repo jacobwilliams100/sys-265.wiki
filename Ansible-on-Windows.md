@@ -26,3 +26,9 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/df9e73d8-31c5-4978-9fcc-d7c47525c362)
 
 ### SSH into MGMT01
+
+Now that the SSH server is running, let's see if we can SSH into MGMT01. Run this command:
+
+```ssh firstname.lastname-adm@firstname.local@mgmt01-yourname```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/865d967e-1ac9-421e-9e72-c09d4907871b)
