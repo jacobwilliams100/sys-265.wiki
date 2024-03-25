@@ -1,3 +1,7 @@
+## Testing
+
+Deployer should be able to reach ansible1, the fully qualified domain, and the outer web.
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e5d4dc64-7301-4377-b188-47a230c7d720)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ac4c1104-69a8-4b2e-b487-7eea1d454ede)
