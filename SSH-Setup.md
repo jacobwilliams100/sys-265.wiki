@@ -6,7 +6,13 @@ Deployer should be able to reach ansible1, the fully qualified domain, and the o
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ac4c1104-69a8-4b2e-b487-7eea1d454ede)
 
+Try elevating to root:
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/bffb613a-9220-4d8a-ac4e-4533a67faaae)
+
+Run this command to install ansible:
+
+```sudo apt install ansible sshpass python3-paramiko```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e5cf3b3f-2fff-4afe-89ac-346dc97df00b)
 
