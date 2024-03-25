@@ -89,7 +89,11 @@ Running playbook
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/45ea4fab-116a-4a0b-a8c1-6ec52dc91d51)
 
+It works!
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5726bc96-45d1-4146-92c0-97a1267a076e)
+
+Let's add some content!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/71e8a44c-2a2c-4cab-9b3b-10b8c9a2e860)
 
