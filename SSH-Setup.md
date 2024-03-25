@@ -20,6 +20,10 @@ Run this command to install ansible:
 
 run this command to create a sudoers file on all linux systems:
 
+```nano /etc/sudoers.d/sys265```
+
+Add the following text into it!
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/379715f6-c8b0-4b69-bea4-2a173b67e4e1)
 
 Generating key:
