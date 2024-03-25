@@ -38,3 +38,12 @@ Now that the SSH server is running, let's see if we can SSH into MGMT01. Run thi
 Add the following lines to inventory.txt on deployer01:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/20e766fe-2da6-47c3-a113-a9e8a9edb471)
+
+### Testing
+
+We are going to see if deployer can reach MGMT01. Run the command:
+
+```ansible windows -i inventory.txt -m win_ping -u firstname.lastname-adm@yfirstname.local --ask-pass```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2ee563f8-92ce-4f64-95db-338eb138469c)
+
