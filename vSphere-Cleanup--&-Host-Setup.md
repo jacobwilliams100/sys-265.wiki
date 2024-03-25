@@ -29,11 +29,17 @@ Add to sudoers group
 
 ### Net Config
 
+Set IP address: 
+
+```10.0.5.91/24```
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/93ffff77-02f6-429e-bba1-25b8ece70f54)
+
+Edit network adapter's config file
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/8d699a56-b3b1-4011-a203-f68085d0b386)
 
-### deployer user
+### Create Deployer User
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0deaa555-845f-4806-91be-83349509da2c)
 
