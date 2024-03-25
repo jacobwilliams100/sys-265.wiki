@@ -1,3 +1,5 @@
+## Deprecating old machines
+
 We are done with web01, nmon01, and docker01 now. You may shut them down and disregard them.
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/bc2c17b7-b4d0-4610-9734-19c7f1807c3d)
@@ -7,7 +9,7 @@ controller01 (Ubuntu)
 ansible01 (CentOS 7)
 ansible01 (Rocky Linux)
 
-## Controller
+## controller01
 
 ### Network Config
 
