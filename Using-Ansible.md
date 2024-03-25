@@ -75,7 +75,16 @@ This screenshot shows that mgmt01 can use the webmin web client to view ansible2
 
 # Ansible Mini-Project: ggiinnoo Webserver
 
+I chose to deploy an apache webserver using the Ansible Galaxy Role ggiinnoo.webserver by ggiinnoo (Gino Jansen) https://galaxy.ansible.com/ui/standalone/roles/ggiinnoo/webserver/
+
+Installing ggiinnoo.webserver
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0f619ef7-f9f1-4fa1-9ab9-d1d3643374d0)
+
+ggiinnoo.webserver playbook
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1f0b8111-d06a-4260-b999-273c104fff5a)
+
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/45ea4fab-116a-4a0b-a8c1-6ec52dc91d51)
 
