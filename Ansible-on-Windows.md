@@ -93,6 +93,19 @@ Switch back to controller and try the command again. The result should be succes
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/be7ca1d8-7fc4-41d3-948a-ffb08efad70e)
 
-### Chocolatey
+## Chocolatey
+
+We are going to deploy some software on mgmt01 and wks01 using chocolatey.
+
+Create a new playbook as shown here:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/59368995-64a0-4d7f-98f2-ed21cc27257d)
+
+### Installing Chocolatey on Windows
+
+The win_chocolatey utility does not seem to be able to install chcolatey properly. I have consulted with multiple classmates on this, nobody knows why it isn't working. So We are going to install Chocolatey manually.
+
+
+
 
 
