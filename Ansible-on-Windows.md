@@ -47,3 +47,52 @@ We are going to see if deployer can reach MGMT01. Run the command:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2ee563f8-92ce-4f64-95db-338eb138469c)
 
+### Updating inventory.txt again
+
+Add the following line to inventory.txt on deployer01:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/048209ef-5130-4b50-bf55-4c4ee8ce97a2)
+
+Repeat the ping command:
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ab2b4cc6-dc5c-4e44-93fb-1ed6b9ada178)
+
+The ping cannot reach wks01. We need to troubleshoot this.
+
+### Ignoring Unknown Hosts
+
+Create the file ansible.cfg with the following lines
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1cb9e6ac-5802-43dd-b2e9-0905a8feea2f)
+
+### Configuring wks01 for ansible
+
+We need to make a couple quick modifications to get wks01 to work with Ansible. Luckily, this machine comes with OpenSSH installed, we simply hacve to enable it.
+
+On wks01: start->search "services"
+
+Find "OpenSSH SSH Server" Rclick->Enable
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/75236987-2262-4686-ada7-990547ed230e)
+
+Open powershell, and follow the previous steps for making Powerhsell the default shell for SSH:
+
+Run these two commands-
+
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+```
+
+```
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+### Try again
+
+Switch back to controller and try the command again. The result should be successful.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/be7ca1d8-7fc4-41d3-948a-ffb08efad70e)
+
+### Chocolatey
+
+
