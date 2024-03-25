@@ -26,17 +26,17 @@ Add the following text into it!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/379715f6-c8b0-4b69-bea4-2a173b67e4e1)
 
-Generating key:
+Generating SSH key:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b721bf4c-c716-441a-873e-60b5dcccc30b)
 
-Moving Keys:
+Moving SSH Keys:
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/70a4dc3e-12d0-4042-afd4-c98c9ba0d27e)
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/53953968-efdc-45bb-af45-1e85eae60b8d)
 
-Successful passwordless login and elevation
+Successful passwordless login and elevation!
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7447862d-d27d-4abc-8edb-c62d972852aa)
 
