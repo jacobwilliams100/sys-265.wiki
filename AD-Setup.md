@@ -20,7 +20,7 @@ Now click and drag your named domain user (not admin) from the Users folder and 
 
 ### With PowerShell
 
-This is also doable with PowerShell. We are going to use it to create a new OU called "Software Deploy", move the user and WKS01 into it, and delete the old OU. Run these commands in PowerShell:
+This is also doable with PowerShell. We are going to use it to create a new OU called "Software Deploy", move the user and WKS01 into it, and delete the old OU. Run these commands in AD01 PowerShell:
 
 ```New-ADOrganizationalUnit -Name "Software Deploy" -Path "DC=fname,DC=local"```
 
@@ -30,4 +30,4 @@ This is also doable with PowerShell. We are going to use it to create a new OU c
 
 ```Get-ADOrganizationalUnit -identity "OU=Test OU, DC=fname,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru | Remove-ADOrganizationalUnit -Confirm:$false```
 
-
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e727ff6b-3718-4cba-813f-fc8de0138261)
