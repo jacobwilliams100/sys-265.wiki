@@ -54,4 +54,12 @@ tick "information" and set Event Sources to "Application Management Group Policy
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/38f77f39-b562-400f-8e9d-192d37b7a211)
 
+Should be very easy to find in the log
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7540321b-fdb5-4f9a-9d8d-b34e6f5fc3e7)
+
+Open powershell and enter using the instance number from the previous step.
+
+```Get-EventLog -LogName System -InstanceID instanceno```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/fc64c163-82bd-4cd6-a5a0-d08a17899596)
