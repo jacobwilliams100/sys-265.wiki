@@ -30,4 +30,4 @@ This is also doable with PowerShell. We are going to use it to create a new OU c
 
 ```Get-ADOrganizationalUnit -identity "OU=Test OU, DC=fname,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru | Remove-ADOrganizationalUnit -Confirm:$false```
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e727ff6b-3718-4cba-813f-fc8de0138261)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b374a90d-a9a2-4860-89a9-c33679f40ffc)
