@@ -105,7 +105,42 @@ Create a new playbook as shown here:
 
 The win_chocolatey utility does not seem to be able to install chcolatey properly. I have consulted with multiple classmates on this, nobody knows why it isn't working. So We are going to install Chocolatey manually.
 
+On wks01, open an Admin PowerShell and enter the following command:
 
+```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7b6b7f1e-5a9f-4c82-b603-8e6735f632dd)
+
+You may need to restart to complete the process.
+
+Repeat on mgmt01
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b861b95c-3ffa-4dbb-98cb-d85cf54c3ffe)
+
+Run the playbook!
+
+```ansible-playbook -i inventory.txt roles/windows_software.yml -u firstname.lastname-adm@firstname.local --ask-pass```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/10ab1eff-636b-47c2-9afc-f1dd1e8c73f9)
+
+Success!
+
+### Adding Notepad++
+
+We are going to add notepad++ installation to this playbook. Add a line in roles/windows_software.yml
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/6d4a7cab-9744-4a10-a645-0dd74c5782fa)
+
+Run the playbook again
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3fd38ff1-d9ae-4d76-a749-ef76c88d35e0)
+
+SSH back into mgmt01 and run the following PowerShell command to show Chocolatey's installed packages:
+
+```C:\ProgramData\chocolatey\bin\choco.exe list```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/70308784-5144-4b8f-b51a-5a799b5ded32)
+
+We can see the software we installed: 7zip, Firefox, and Notepad++ !!
 
 
