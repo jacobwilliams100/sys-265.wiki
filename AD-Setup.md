@@ -48,3 +48,18 @@ Now on the left side of the screen, click File and Storage Services->Shares->Rcl
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a26c824e-99b5-46d8-9357-a066312544f9)
 
+Choose the default options, but name it "Software" and make sure you put it on MGMT01, not AD01
+
+Rclick the new share, Open, and drag the puTTY msi from Downloads into it!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/949caca3-38f1-42a2-9e66-6fe4ab3fdaea)
+
+## Access from WKS01
+
+Let's test the new share! Switch to WKS01, switch to the regular domain user, open explorer, and in the bar type \\mgmt01-fname.fname.local
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5d79d356-a1d1-42a0-8d3c-28f525c0ee07)
+
+You should see the software folder. Check inside and see if the installer is there!
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/51b74545-9e4e-4f32-8226-7d9cd7c746d8)
