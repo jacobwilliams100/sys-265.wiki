@@ -31,3 +31,20 @@ This is also doable with PowerShell. We are going to use it to create a new OU c
 ```Get-ADOrganizationalUnit -identity "OU=Test OU, DC=fname,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru | Remove-ADOrganizationalUnit -Confirm:$false```
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b374a90d-a9a2-4860-89a9-c33679f40ffc)
+
+## Deploying Software via GPO
+
+First, download the latest Putty installation msi from https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/579047fe-858f-4033-89b7-0cd11f6c3111)
+
+# Creating Share
+
+Use Server Manager on MGMT01 to install the "File Server Resource Manager" Role on MGMT01
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4b65394a-5a38-4c32-bf2c-3427fad7655e)
+
+Now on the left side of the screen, click File and Storage Services->Shares->Rclick->New Share
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/a26c824e-99b5-46d8-9357-a066312544f9)
+
