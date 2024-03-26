@@ -42,5 +42,16 @@ PuTTY should be installed and usable now
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/f5277d1e-e572-460d-a6a9-0c1efac13f06)
 
+### Event Viewer
+
+Start->Search Event Viewer, open it
+
+Windows Logs->System->Filter Current Log
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/61b40127-5abc-41d3-9a6c-bb1935de0ca9)
+
+tick "information" and set Event Sources to "Application Management Group Policy", click ok
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/38f77f39-b562-400f-8e9d-192d37b7a211)
 
 
