@@ -24,4 +24,13 @@ Use Manage->Add Roles and Features to add "File Server" and "File Server Resourc
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3fb23dd1-f153-4f08-a2ef-389d931be83f)
 
+On both, open Computer Management
+
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4832d052-4d98-4171-81bf-231bbd1d77df)
+
+Shared Folders->Shares->Rclick->New Share
+
+set a path ```C:\(dfs1/dfs2)```
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ca20347f-a930-4658-a293-eaa8acc32941)
+
