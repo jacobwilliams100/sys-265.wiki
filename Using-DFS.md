@@ -16,3 +16,42 @@ Run this powershell command:
 Use Server Manager->Add Roles and Features to install DFS Namespaces and DFS Replication on MGMT01
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4ee24efa-cabe-49e4-8a21-15d93e53e225)
+
+And then use the same process to add the DFS replication role to dfs01 and dfs02
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/b8a0f205-a4b0-4693-9ae7-f281fb70efb4)
+
+### DFS Console
+
+Open DFS Management on MGMT01 (it's under tools)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/e8ca7e0d-dc99-4676-a308-f597901569d1)
+
+Create a new namespace
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/5e0cfc4c-b112-4479-bef4-f33cab80debb)
+
+Put it on mgmt01
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/6796576c-3dce-4be3-bf2b-3008e960a76a)
+
+Name it "dffshare"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7ccf7b81-ecbd-40ff-bf79-1cf66aee780c)
+
+Change the permissions to the second option "All users have read and write permissions"
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/7f7210dd-a22f-4488-aeae-523d4f2cb43b)
+
+Domain based namespace
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3b8fac6b-f8d7-4c51-a327-66b13c458e8b)
+
+Result should look like this
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c20b700-3957-40fc-8b17-a7ad49b9d0ab)
+
+### Testing
+
+We will test this by creating a folder in the namespace.
+
