@@ -10,6 +10,18 @@ Power both on, and set default passwords, and use ```sconfig``` to set network c
 
 Don't forget to add DNS Pointer and A Records on AD01 via MGMT01
 
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0b240a12-e30c-4299-822b-50691f041d07)
+
 And add them to managed servers with Rclick All Servers -> Add Servers
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/ef8f1964-f4dc-462f-94a6-b289afe89889)
+
+### Adding File Server Role
+
+Use Manage->Add Roles and Features to add "File Server" and "File Server Resource Manager" roles to dfs01 and dfs02
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/d9f07921-49ec-40f9-a509-b9f8d753e2d4)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/3fb23dd1-f153-4f08-a2ef-389d931be83f)
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/4832d052-4d98-4171-81bf-231bbd1d77df)
