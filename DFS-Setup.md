@@ -46,4 +46,5 @@ Switch to wks01 and sign in as your named domain admin account
 
 Open powershell, and run these commands. It will create text files in the two new shares, add some text to them, and then read them back out.
 
-![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/684db9fd-5c30-478d-91ab-7fc388cbfec9)
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/036e3b7c-7265-4195-bcf4-a3633deee0b5)
+
