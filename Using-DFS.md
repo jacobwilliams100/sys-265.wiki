@@ -51,7 +51,7 @@ Result should look like this
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/1c20b700-3957-40fc-8b17-a7ad49b9d0ab)
 
-### Testing
+### Namespace Folder
 
 We will test this by creating a folder in the namespace.
 
@@ -86,6 +86,10 @@ Pick Full Mesh
 Results should look like this
 
 ![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/37638564-e7a8-43db-bbeb-e54583ed20d2)
+
+### Testing
+
+We will test this namespace now. Switch to wks01
 
 
 
