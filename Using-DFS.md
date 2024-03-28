@@ -55,3 +55,37 @@ Result should look like this
 
 We will test this by creating a folder in the namespace.
 
+Click "New Folder" in the console
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/0d588db9-5a3e-4d24-832c-5351adbba1f2)
+
+Name it SYS265, and add the paths to dfs1 and dfs2 we set up earlier.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/22179707-4692-4240-967c-724975944169)
+
+Yes for replication
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/02f11338-7e8b-4e0e-91af-d1c941d9a115)
+
+It will open this new Wizard, click next
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/c33e3f26-17c5-46f8-9202-8802127a0a60)
+
+Make sure both target folders are listed. Next Again.
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/2ee03f24-9cad-4f6f-a417-3649e308ac9f)
+
+Primary member = DFS1
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/37e40acb-6429-4843-b2cb-7b3a10cd5351)
+
+Pick Full Mesh
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/108510c4-478a-4710-ac8e-da365188fb40)
+
+Results should look like this
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/37638564-e7a8-43db-bbeb-e54583ed20d2)
+
+
+
