@@ -1,0 +1,3 @@
+During setup of a DFS Replication Group on Windows Server, one must designate a Primary Member. This is different from a Single Master. All this does is specify the "template" directory for the initial replication. During the initial replication, the contents of the Primary Member directory will be replicated to all other specified directories, replacing their contents. After this initial replication, the primary member is not functionally distinct from the other members; a change made on any member directory will replicate to all other member directories, including the primary member.
+
+https://techcommunity.microsoft.com/t5/storage-at-microsoft/the-primary-member-in-dfs-replication/ba-p/423127
