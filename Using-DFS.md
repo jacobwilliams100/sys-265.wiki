@@ -89,7 +89,17 @@ Results should look like this
 
 ### Testing
 
-We will test this namespace now. Switch to wks01
+We will test this namespace now. Switch to wks01 and open powershell
+
+Run the following commands
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/92394b18-56b1-450f-b4dd-5f9e9d22db90)
+
+Notice dfs2.txt is gone. This is because the contents of dfs1 are replicated across the namespace, overwriting the original contents of dfs2.
+
+Now run these commands to show the replication of the folder's contents across both directories
+
+![image](https://github.com/jacobwilliams100/sys-265/assets/157998298/24e28973-a0c1-4451-aa21-4e48523fd9ab)
 
 
 
